@@ -1,0 +1,95 @@
+# Job Application Workflow v1.0
+
+[English](#english) | [简体中文](#简体中文)
+
+## English
+
+### Overview
+
+Job Application Workflow is an Agent Skill adapted from a guide on using GPT to write resumes and cover letters. It helps you assess a role, tailor your application from your existing experience, and record your submission after you confirm it.
+
+### Key features
+
+- Evidence-based job-fit assessment, with a fit score, strengths, gaps, and a recommendation.
+- Job requirement and applicant tracking system (ATS) keyword analysis, followed by resume tailoring and a separate recruiter-style review.
+- Copy-ready cover letters and application emails, plus a one-line record after you confirm submission.
+
+### Workflow
+
+1. **Assess fit.** Provide the job description and an accessible resume or experience document. Below 60%, the Skill recommends stopping. Above 60%, it waits for your approval to proceed.
+2. **Choose a resume format and tailor it.** Choose **Content Only (Recommended)** for copy-ready English sections and guidance on which experiences to retain, reduce, remove, or rewrite. Choose **Complete Resume** for a tailored file that follows your existing layout as closely as possible and lets readability determine the page count. The Skill summarizes employer requirements and ATS keywords before rewriting.
+3. **Review the resume.** In either format, the Skill reviews the whole draft as an experienced recruiter and presents its findings separately. You can request copy-ready revisions to individual sections. Approve the resume before moving to the cover letter.
+4. **Confirm cover letter details and review the draft.** The Skill gathers candidate contact details, employer and application information, and your reasons for applying. It flags missing, uncertain, or conflicting details in one request. It waits for confirmation even when all details are available. You can correct details or ask it to proceed without specific items. The letter is copy-ready English plain text, with four body paragraphs totaling 250–400 words and written to fit on one page. Review it and request revisions as needed.
+5. **Submit and record the application.** The Skill drafts an application email if needed. You submit the application yourself. Once you confirm submission and the actual date, the Skill returns one line in the format `YYYY-MM-DD | Company Name | Position Title`.
+
+### Installation
+
+1. Download and extract the repository or clone it locally. Keep the folder named `job-application-workflow` and keep [SKILL.md](SKILL.md) and the `references/` directory together.
+2. For Codex, copy the whole folder to `~/.agents/skills/` for personal use or to `.agents/skills/` inside a workspace for workspace-specific use. For another Agent Skills host, follow its documented skill installation instructions.
+3. In Codex, invoke `$job-application-workflow` or select it from the skill picker. If it does not appear, restart Codex. See [Codex skill installation and discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
+
+### Usage guide
+
+Provide your resume or experience document once and keep the original accessible in your job application workspace. For each application, start a separate conversation or application context and keep the posting and materials in a dedicated folder. When the candidate document remains accessible, you normally only need to provide the new job description. You can also ask for help with a specific part of the workflow.
+
+### Demo
+
+This example uses a fictional employer and role. With an accessible candidate document, start with:
+
+> Use $job-application-workflow to assess my fit for the Operations Coordinator role at Northstar Example Co. Here is the job description: [paste the job description].
+
+If the score is above 60% and you want to proceed, approve the next step and choose Content Only to use your own resume template. Review the tailored resume and the separate findings. If you continue to the cover letter, confirm the collected information before reviewing the draft. After you submit and confirm the actual date, the record looks like this:
+
+`2026-11-18 | Northstar Example Co. | Operations Coordinator`
+
+### Limitations
+
+- The fit score is an evidence-based assessment. The workflow defines no scoring formula and no rule for exactly 60%.
+- A reusable resume or experience document must remain accessible. Drafts rely on the information you provide or confirm.
+- Cover letters are plain text only. Submit applications yourself and copy the tracking line wherever you keep your records. The Skill creates no tracking file, database, or Notion integration.
+
+## 简体中文
+
+### 项目概述
+
+Job Application Workflow 是一个 Agent Skill，源自一份使用 GPT 撰写简历和求职信的指南。它可以帮助你评估岗位匹配度，基于已有经历准备有针对性的申请材料，并在你确认已投递后生成申请记录。
+
+### 主要功能
+
+- 基于已有证据评估岗位匹配度，给出匹配分数、优势、差距和申请建议。
+- 分析岗位要求和招聘管理系统（ATS）关键词，定制简历，并从招聘人员的角度单独审阅。
+- 提供可直接复制的求职信和申请邮件，并在你确认已投递后生成一行申请记录。
+
+### 工作流程
+
+1. **评估匹配度。** 提供职位描述，以及当前可访问的简历或个人经历文档。匹配度低于 60% 时，Skill 会建议停止申请。高于 60% 时，会先等待你确认是否继续。
+2. **选择简历形式并定制内容。** 选择 **仅提供内容（推荐）**，即可获得各部分可直接复制的英文内容，以及哪些经历应保留、精简、删除或改写的建议。选择 **完整简历**，即可获得一份尽可能沿用原有布局的定制简历文件，页数以可读性为准。Skill 会先总结雇主要求和 ATS 关键词，再改写简历。
+3. **审阅简历。** 无论选择哪种形式，Skill 都会以资深招聘人员的视角审阅整份简历，并单独呈现审阅意见。你可以要求修改某些部分，并获得可直接复制的内容。确认简历后，再进入求职信环节。
+4. **确认求职信信息并审阅草稿。** Skill 会整理你的联系方式、雇主和申请信息，以及你的申请动机，并一次性指出缺失、不确定或相互矛盾的信息。即使信息齐全，也会等待你确认。你可以更正信息，或明确要求跳过某些信息继续。求职信以可直接复制的英文纯文本提供，正文共四段、250–400 个英文单词，篇幅控制在一页以内。你可以审阅草稿并要求修改。
+5. **投递并记录申请。** 如有需要，Skill 会起草申请邮件。你自行投递申请。确认已投递及实际投递日期后，Skill 会返回一行记录，格式为 `YYYY-MM-DD | 公司名称 | 职位名称`。
+
+### 安装方法
+
+1. 下载并解压此仓库，或将其克隆到本地。保留文件夹名称 `job-application-workflow`，并将 [SKILL.md](SKILL.md) 与 `references/` 目录放在同一个文件夹内。
+2. 如果使用 Codex，将整个文件夹复制到 `~/.agents/skills/` 供个人使用，或复制到工作区内的 `.agents/skills/`，供该工作区使用。如果使用其他支持 Agent Skills 的工具，请按该工具的文档安装。
+3. 在 Codex 中输入 `$job-application-workflow`，或在技能选择器中选择它。如果找不到该技能，请重启 Codex。参见 [Codex 技能安装与发现文档（英文）](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
+
+### 使用指南
+
+首次提供简历或个人经历文档，并在求职工作区保留可访问的原件。每次申请新职位时，开启独立对话或申请上下文，并将职位描述和申请材料保存在专用文件夹中。只要原始候选人文档仍可访问，后续申请通常只需提供新的职位描述。你也可以只请求协助处理流程中的某个环节。
+
+### 使用演示
+
+以下示例中的雇主和岗位均为虚构。在候选人文档可访问时，可以这样开始：
+
+> 请使用 $job-application-workflow 评估我与 Northstar Example Co. 的 Operations Coordinator 岗位的匹配度。职位描述如下：[粘贴职位描述]。
+
+如果匹配度高于 60%，且你希望继续，请确认进入下一步，并选择“仅提供内容”，以便使用自己的简历模板。审阅定制简历和单独列出的审阅意见。如果继续撰写求职信，请先确认 Skill 收集的信息，再审阅草稿。自行投递并确认实际投递日期后，记录如下：
+
+`2026-11-18 | Northstar Example Co. | Operations Coordinator`
+
+### 使用限制
+
+- 匹配分数是基于证据的评估。流程未规定计算公式，也未规定匹配度恰好等于 60% 时如何处理。
+- 用于重用的简历或个人经历文档必须保持可访问。草稿基于你提供或确认的信息。
+- 求职信仅以纯文本提供。请自行投递申请，并将单行记录复制到你平时记录申请的地方。Skill 不会创建跟踪文件或数据库，也不会集成 Notion。

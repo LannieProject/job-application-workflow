@@ -1,0 +1,4 @@
+applications/
+private/
+.env
+.DS_Store
