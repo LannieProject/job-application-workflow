@@ -1,46 +1,44 @@
 # Job Application Workflow v1.0
 
-[English](#english) | [简体中文](#简体中文) | [快速使用](#快速使用)
+[English](#english) | [简体中文](#简体中文) | [Quick Start](#quick-start) | [快速使用](#快速使用)
 
-## 快速使用
+## English
 
-### 首次使用：安装并开始
+### Quick Start
 
-把下方整段提示词复制到 ChatGPT、Codex 或其他 AI 工具。安装方式取决于当前工具和权限，部分平台需要你确认或手动上传。
+#### First use: Install and get started
+
+Copy the prompt below into ChatGPT, Codex, or another AI tool. Installation depends on the tool and your permissions. Some platforms may require confirmation or a manual upload.
 
 ```text
-请帮我安装并启用以下 GitHub 项目中的 AI 求职工作流 Skill：
+Please install and enable the Job Application Workflow Skill from this GitHub repository:
 
 https://github.com/LannieProject/job-application-workflow
 
-请自动完成以下操作：
+1. Read the repository's README.md to understand what the Skill does and how to install it.
+2. Download the project and install it in the correct user-level Skills directory for my AI tool and operating system so I can reuse it across workspaces. If the platform manages Skills through a library, use its supported installation method.
+3. Preserve the original SKILL.md and all files in the references directory. Do not modify the workflow.
+4. Verify that the Skill is installed and can be invoked.
+5. After installation, explain in English how to start and use the Skill.
+6. Ask me to upload my current resume or a document detailing my experience and provide the target job description, then begin the workflow.
 
-1. 读取 GitHub 仓库中的 README.md，了解项目功能及安装方法。
-2. 根据当前 AI 工具和操作系统，下载项目并安装到正确的用户级 Skills 目录，使我可以在不同的工作区中重复使用。如果当前平台通过技能库管理安装，请使用该平台支持的安装方式。
-3. 保留原始 SKILL.md 和 references 目录中的全部文件，不要修改原有工作流。
-4. 检查安装是否成功，以及 Skill 是否能够正常调用。
-5. 安装完成后，用中文向我介绍如何启动和使用这个求职工作流。
-6. 引导我上传现有简历或完整个人经历文档，并提供目标职位描述，然后开始求职流程。
+Use English for our conversation, fit assessments, resume reviews, revision suggestions, and all application materials, including the resume, cover letter, and application email.
 
-请默认使用中文与我沟通，包括岗位匹配度分析、简历审核和修改建议，但简历、Cover Letter 和求职邮件使用英文。
-
-请尽可能直接执行安装操作，而不是仅向我提供安装教程。如果需要授权，请引导我完成。如果当前平台不支持 Agent Skills 安装，请明确说明，并提供适用于当前平台的替代使用方式。
+Complete the installation directly where possible. If authorization is required, guide me through it. If this platform does not support installing Agent Skills, explain the limitation and provide an alternative I can use here.
 ```
 
-### 以后使用：调用已安装的 Skill
+#### Later use: Invoke the installed Skill
 
-每次申请新职位时，把下方提示词复制到新对话，并贴上该职位的描述。如果原有简历或个人经历文档仍可访问，可以直接复用。
+For each new role, copy this prompt into a new chat and paste the job description. The Skill can reuse your resume or experience document if it is still accessible.
 
 ```text
-请使用已安装的 job-application-workflow Skill，帮我评估这个职位的匹配度。优先使用当前对话或工作区中可访问的简历或个人经历文档。如果无法访问，请提醒我上传。
+Use the installed job-application-workflow Skill to assess my fit for this role. Use my resume or experience document if it is accessible in this chat or workspace. If you cannot access it, ask me to upload it.
 
-请先用中文给出匹配度、匹配依据、主要差距和申请建议，等我确认后再继续。请用中文沟通和提供审阅建议，用英文撰写简历、Cover Letter 和求职邮件。
+First, give me the fit assessment, supporting evidence, key gaps, and a recommendation. Wait for my approval before continuing. Use English for our conversation, feedback, and application materials.
 
-职位描述：
-[粘贴职位描述]
+Job description:
+[Paste the job description]
 ```
-
-## English
 
 ### Overview
 
@@ -87,6 +85,44 @@ If the score is above 60% and you want to proceed, approve the next step and cho
 - Cover letters are plain text only. Submit applications yourself and copy the tracking line wherever you keep your records. The Skill creates no tracking file, database, or Notion integration.
 
 ## 简体中文
+
+### 快速使用
+
+#### 首次使用：安装并开始
+
+把下方整段提示词复制到 ChatGPT、Codex 或其他 AI 工具。安装方式取决于当前工具和权限，部分平台需要你确认或手动上传。
+
+```text
+请帮我安装并启用以下 GitHub 项目中的 AI 求职工作流 Skill：
+
+https://github.com/LannieProject/job-application-workflow
+
+请自动完成以下操作：
+
+1. 读取 GitHub 仓库中的 README.md，了解项目功能及安装方法。
+2. 根据当前 AI 工具和操作系统，下载项目并安装到正确的用户级 Skills 目录，使我可以在不同的工作区中重复使用。如果当前平台通过技能库管理安装，请使用该平台支持的安装方式。
+3. 保留原始 SKILL.md 和 references 目录中的全部文件，不要修改原有工作流。
+4. 检查安装是否成功，以及 Skill 是否能够正常调用。
+5. 安装完成后，用中文向我介绍如何启动和使用这个求职工作流。
+6. 引导我上传现有简历或完整个人经历文档，并提供目标职位描述，然后开始求职流程。
+
+请默认使用中文与我沟通，包括岗位匹配度分析、简历审核和修改建议，但简历、Cover Letter 和求职邮件使用英文。
+
+请尽可能直接执行安装操作，而不是仅向我提供安装教程。如果需要授权，请引导我完成。如果当前平台不支持 Agent Skills 安装，请明确说明，并提供适用于当前平台的替代使用方式。
+```
+
+#### 以后使用：调用已安装的 Skill
+
+每次申请新职位时，把下方提示词复制到新对话，并贴上该职位的描述。如果原有简历或个人经历文档仍可访问，可以直接复用。
+
+```text
+请使用已安装的 job-application-workflow Skill，帮我评估这个职位的匹配度。优先使用当前对话或工作区中可访问的简历或个人经历文档。如果无法访问，请提醒我上传。
+
+请先用中文给出匹配度、匹配依据、主要差距和申请建议，等我确认后再继续。请用中文沟通和提供审阅建议，用英文撰写简历、Cover Letter 和求职邮件。
+
+职位描述：
+[粘贴职位描述]
+```
 
 ### 项目概述
 
